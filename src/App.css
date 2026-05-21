@@ -1,0 +1,9 @@
+/*Código Trabajo Clase */
+.mi_titulo {
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  color: rgb(144, 103, 103);
+}
+
+.avatar {
+  border-radius: 50%;
+}
